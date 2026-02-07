@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Luminv4/real-script/refs/heads/main/lumin-script"))()
